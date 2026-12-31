@@ -26,7 +26,8 @@ Welcome to my GitHub profile! I'm an aspiring Data Analyst who enjoys cleaning, 
 ---
 
 ## 📊 Featured Projects
--[IKEA Gifting: Customer Analysis & RFM Segmentation](https://github.com/riyabhatts/IKEA-Gifting--Customer-Analytics-and-RFM-Segmentation):identify high-value customers, flag churn risk and support targeted retention.
+
+- [IKEA Gifting: Customer Analysis & RFM Segmentation](https://github.com/riyabhatts/IKEA-Gifting--Customer-Analytics-and-RFM-Segmentation):identify high-value         customers, flag churn risk and support targeted retention.
 - [Employee Attrition Analysis](https://github.com/riyabhatts/employee-attrition-analysis-): identifying what drives employee attrition
 - [Customer Behaviour Analysis](https://github.com/riyabhatts/customer-behaviour-analysis): finding purchasing patterns and key insights
 - [Super Store Sales Dashboard](https://github.com/riyabhatts/Super-Store-Sales-dashboardd): sales dashboard
